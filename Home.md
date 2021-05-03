@@ -11,3 +11,13 @@
 •[개발일지](https://github.com/Chodabeen/miniproject-contacts/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
+
+
+
+
+## Who are we
+
+1. 최소미
+2. 조다빈
+
+
