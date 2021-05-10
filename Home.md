@@ -5,7 +5,8 @@
 **1. 서비스**
 
 •[서비스 상세](https://github.com/Chodabeen/miniproject-contacts/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
-• [함수 설명] (
+
+• [함수 설명](https://github.com/Chodabeen/miniproject-contacts/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 
 **2. 협업**
 
